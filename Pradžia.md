@@ -1,0 +1,1 @@
+Sveiki atvykę į komandos "34" semestro projekto wiki!
